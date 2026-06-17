@@ -1,0 +1,187 @@
+:root {
+  color: #172026;
+  background: #f6f7f9;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.game-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  text-align: center;
+}
+
+.game-title {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  margin-bottom: 48px;
+  color: #1f6feb;
+  font-weight: 800;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.game-btn {
+  padding: 1rem 2rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.game-btn.primary {
+  background: linear-gradient(135deg, #1f6feb 0%, #1158c7 100%);
+  color: #ffffff;
+}
+
+.game-btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px -2px rgba(31, 111, 235, 0.4);
+}
+
+.game-btn.secondary {
+  background: #ffffff;
+  color: #1f6feb;
+  border: 2px solid #1f6feb;
+}
+
+.game-btn.secondary:hover {
+  background: #f0f6ff;
+  transform: translateY(-2px);
+}
+
+.game-btn.danger {
+  background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+  color: #ffffff;
+}
+
+.game-btn.danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px -2px rgba(229, 62, 62, 0.4);
+}
+
+.timer-display {
+  margin-bottom: 48px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.timer-value {
+  font-size: clamp(3rem, 10vw, 6rem);
+  font-weight: 800;
+  color: #1f6feb;
+  margin-bottom: 16px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 16px;
+  background: #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1f6feb 0%, #38a169 100%);
+  border-radius: 8px;
+  transition: width 1s linear, background 0.3s ease;
+}
+
+.game-hint {
+  color: #53616c;
+  font-size: 1.1rem;
+}
+
+.game-hint .hint-sub {
+  margin-top: 8px;
+  color: #e53e3e;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.failed-message {
+  margin-bottom: 48px;
+}
+
+.failed-icon {
+  font-size: 5rem;
+  margin: 0 0 16px 0;
+}
+
+.failed-text {
+  font-size: 1.25rem;
+  color: #e53e3e;
+  font-weight: 600;
+  margin: 0;
+}
+
+.menu-screen {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.menu-screen .game-title {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.playing-screen {
+  background: linear-gradient(135deg, #13547a 0%, #80d0c7 100%);
+}
+
+.playing-screen .game-title {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.playing-screen .timer-value {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.playing-screen .game-hint {
+  color: #ffffff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.playing-screen .game-hint .hint-sub {
+  color: #ffd700;
+}
+
+.playing-screen .progress-bar {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.failed-screen {
+  background: linear-gradient(135deg, #434343 0%, #000000 100%);
+}
+
+.failed-screen .game-title {
+  color: #e53e3e;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
